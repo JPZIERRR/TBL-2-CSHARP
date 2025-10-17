@@ -1,0 +1,115 @@
+João Pedro Martins Fornazier - 124405
+Diogo Roberto Martins Fornazier - 124399
+Rodrigo Lucas Ferreira - 124619
+
+ 1-
+
+public class Program
+{
+    static void Main()
+    {
+        int a = 5;
+        int b = a;
+
+        b = 10;
+
+        Console.WriteLine(a);
+        Console.WriteLine(b);
+
+    }
+}
+
+ 
+2- 
+class Pessoa{
+        public string Nome;
+
+    static void Main()
+    {   
+    Pessoa p1 = new Pessoa();
+    p1.Nome = "João";
+    Pessoa p2 = p1;
+    p2.Nome = "Rodrigo";
+    Console.WriteLine(p1.Nome);
+    Console.WriteLine(p2.Nome); 
+
+    }
+}
+
+ 
+ 3-
+using System;
+
+public class Program
+{
+   
+    
+    public static void Main()
+    {
+         double num1 = 2.3; 
+         Console.WriteLine($"{num1}");
+         int num2 = (int)num1;
+         Console.WriteLine($"{num2}");
+    }
+}
+
+ 4-
+public class Program
+{
+
+
+    public static void Main()
+    {
+        Console.WriteLine("Digite um número");
+        string stringNumero = Console.ReadLine();
+        int numConvert;
+
+        bool sucesso = int.TryParse(stringNumero, out numConvert);
+
+        if(sucesso) {
+            Console.WriteLine("Conversão bem sucedida " + numConvert);
+        } else
+        {
+            Console.WriteLine("Fala na conversão.");
+
+        }
+    }
+}
+
+5-
+O conteúdo presente é igual, mas a referencia na memória é diferente.
+
+6- A saída será 100.
+
+6¹. Porque quando usamos o "int[] numero2 = numero1 estamos referenciando o numero1, e quando alteramos o numero2[0] = estamos alterando o valor."
+
+6². Para evitar que numeros1 seja modificado ao alterar numeros2 devemos criar uma cópia independente do array ao invez de apenas copiar a referência
+
+7- O tipo primitivo armazena diretamente o valor na memória stack, já o tipo de referencia armazena um endereço de memória para os dados reais.
+
+  Exemplo de cópia em tipo primitivo:
+
+   int a = 10;
+   int b = a;
+   b = 20;
+   Console.WriteLine(a);
+   Console.WriteLine(b);
+
+ Exemplo de cópia em tipo de referência: 
+
+   class Pessoa {
+   public string Nome;
+   }
+   Pessoa p1 = new Pessoa();
+   p1.Nome = "Alice";
+   Pessoa p2 = p1;
+   p2.Nome = "Bob";
+   Console.WriteLine(p1.Nome);
+   Console.WriteLine(p2.Nome);
+
+8- 
+object obj = "123";
+int x = Convert.ToInt32(obj);
+
+9- 
+99
